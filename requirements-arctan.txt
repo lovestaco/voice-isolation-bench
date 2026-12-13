@@ -1,0 +1,4 @@
+# Arctan's SDK needs numpy>=2, which conflicts with the main pins. Use a separate venv just for scripts/arctan_api.py:
+#   python3.11 -m venv .venv-arctan && .venv-arctan/bin/pip install -r requirements-arctan.txt
+arctan-vi==0.8.1
+soundfile==0.12.1
