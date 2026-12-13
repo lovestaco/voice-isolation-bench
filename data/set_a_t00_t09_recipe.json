@@ -1,0 +1,75 @@
+{
+ "note": "Exact draw of set A targets t00-t09 (the first 60 clips). Drawn once with seed 1234 by make_testset.py; that draw depended on the filesystem's directory order, so the result is pinned here and make_testset.py rebuilds the clips from it bit-identically. Offsets are in samples at 16 kHz.",
+ "clips": {
+  "t00": {
+   "target_utt": "2300-131720-0027",
+   "interferer_utt": "5683-32879-0004",
+   "interferer_offset": 33298,
+   "noise_file": "data/raw/DKITCHEN/ch01.wav",
+   "noise_offset": 592137
+  },
+  "t01": {
+   "target_utt": "4446-2273-0016",
+   "interferer_utt": "5683-32866-0013",
+   "interferer_offset": 2732,
+   "noise_file": "data/raw/DWASHING/ch01.wav",
+   "noise_offset": 1206016
+  },
+  "t02": {
+   "target_utt": "2961-960-0018",
+   "interferer_utt": "672-122797-0001",
+   "interferer_offset": 61974,
+   "noise_file": "data/raw/NFIELD/ch01.wav",
+   "noise_offset": 3165419
+  },
+  "t03": {
+   "target_utt": "7176-88083-0024",
+   "interferer_utt": "1089-134691-0008",
+   "interferer_offset": 7100,
+   "noise_file": "data/raw/STRAFFIC/ch01.wav",
+   "noise_offset": 639496
+  },
+  "t04": {
+   "target_utt": "3729-6852-0018",
+   "interferer_utt": "2300-131720-0010",
+   "interferer_offset": 65087,
+   "noise_file": "data/raw/TCAR/ch01.wav",
+   "noise_offset": 1375758
+  },
+  "t05": {
+   "target_utt": "7729-102255-0042",
+   "interferer_utt": "7021-85628-0003",
+   "interferer_offset": 73050,
+   "noise_file": "data/raw/DKITCHEN/ch01.wav",
+   "noise_offset": 1804342
+  },
+  "t06": {
+   "target_utt": "908-31957-0014",
+   "interferer_utt": "2094-142345-0030",
+   "interferer_offset": 7111,
+   "noise_file": "data/raw/DWASHING/ch01.wav",
+   "noise_offset": 2904394
+  },
+  "t07": {
+   "target_utt": "61-70970-0015",
+   "interferer_utt": "7176-92135-0040",
+   "interferer_offset": 3633,
+   "noise_file": "data/raw/NFIELD/ch01.wav",
+   "noise_offset": 4443304
+  },
+  "t08": {
+   "target_utt": "2830-3980-0055",
+   "interferer_utt": "2094-142345-0010",
+   "interferer_offset": 351536,
+   "noise_file": "data/raw/STRAFFIC/ch01.wav",
+   "noise_offset": 2561819
+  },
+  "t09": {
+   "target_utt": "8555-284449-0018",
+   "interferer_utt": "4446-2273-0008",
+   "interferer_offset": 648,
+   "noise_file": "data/raw/TCAR/ch01.wav",
+   "noise_offset": 3491764
+  }
+ }
+}

@@ -1,0 +1,30 @@
+# Pinned environment used for the article (Python 3.11, CPU only).
+# torch is only needed for GTCRN's STFT (and timing_clean.py); the CPU wheel comes from the PyTorch index.
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==1.26.4
+scipy==1.17.1
+pandas==3.0.6
+soundfile==0.12.1
+soxr==1.2.0
+librosa==0.10.2.post1
+numba==0.68.1
+llvmlite==0.50.0
+onnxruntime==1.32.0
+torch==2.5.1+cpu
+pyrnnoise==0.4.6
+faster-whisper==1.2.1
+ctranslate2==4.9.2
+tokenizers==0.23.3
+huggingface-hub==2.6.0
+av==18.1.1
+jiwer==4.0.0
+rapidfuzz==3.14.7
+whisper-normalizer==1.0.1
+indic-numtowords==1.1.0
+text2num==3.1.0
+regex==2026.12.8
+matplotlib==3.11.2
+pillow==13.0.0
+requests==2.34.2
+websockets==17.4
+tabulate==0.10.0

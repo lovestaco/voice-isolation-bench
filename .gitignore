@@ -1,0 +1,24 @@
+# downloaded / generated, never committed
+data/raw/
+data/testset_A/
+data/krisp_bench/raw/
+data/krisp_bench/in16k/
+data/krisp_bench/krisp_vi25_default/
+data/krisp_bench/raw_meta_*.jsonl
+data/krisp_bench/manifest.csv
+data/krisp_bench/segments16k.json
+outputs/
+tools/
+models/
+results/*
+!results/.gitkeep
+charts/img/
+.venv/
+.venv-arctan/
+__pycache__/
+*.pyc
+*.wav
+*.flac
+*.zip
+*.tar.gz
+.env
